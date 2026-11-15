@@ -12,19 +12,6 @@
 
 ---
 
-## 🛠️ Featured Projects  
-
-### 🚀 [Algo Trading Framework](https://github.com/kais-grati/Algo-Trading-Framework)
-A modular framework for developing, backtesting, and deploying algorithmic trading strategies.  
-*Tech Stack:* Python  
-
----
-
-### 🔗 [Chain Exam](https://github.com/kais-grati/chain_exam)
-A decentralized exam verification platform built during a **SUI Blockchain Hackathon**.  
-*Tech Stack:* React, TypeScript, TailwindCSS, SUI Smart Contracts  
-
----
 
 ## 📊 GitHub Stats  
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kais-grati&layout=compact&theme=tokyonight)
