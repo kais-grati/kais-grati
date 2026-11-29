@@ -6,21 +6,15 @@
 ---
 
 ## 🧠 About Me  
-- 💻 Experienced in **Python**, **Java** and **Full Stack Web Development** (React, TypeScript, TailwindCSS)  
+- 💻 Experienced in **Python**, **Java**, **Full Stack Web Development** (React, TypeScript, TailwindCSS), **DevOPS** and **Networking**
 - 📊 Interested in **algorithmic trading**, **quantitative finance**, and **blockchain technologies**  
 - 🧩 Always exploring how **ML** can enhance decision-making in financial systems  
 
 ---
 
-
-## 📊 GitHub Stats  
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kais-grati&layout=compact&theme=tokyonight)
-
----
-
-## 🌍 Connect With Me  
+## 🌍 Check out my work updates on Linekdin  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kais-grati-9777b2269/)  
 
 ---
 
-⭐️ *Check out my repositories below — I’m always building something new!*
+⭐️ *Check out my repositories below. I’m always building something new!*
