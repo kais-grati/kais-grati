@@ -6,7 +6,7 @@
 ---
 
 ## 🧠 About Me  
-- 💻 Experienced in **Python**, **Java**, **Full Stack Web Development** (React, TypeScript, TailwindCSS), **DevOPS** and **Networking**
+- 💻 Experienced in **Python**, **Lower level langs**, **Full Stack Web Dev** (React, TypeScript, TailwindCSS), **DevOPS** and **Networking**
 - 📊 Interested in **algorithmic trading**, **quantitative finance**, and **blockchain technologies**  
 - 🧩 Always exploring how **ML** can enhance decision-making in financial systems  
 
